@@ -232,6 +232,7 @@ header .home-button {
 
 header .home-button .home-icon {
     display: inline-flex;
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: clamp(2.75rem, 3.5vw, 3rem);
     block-size: auto;
     z-index: 2;
@@ -244,6 +245,7 @@ header .home-button .home-icon {
 }
 
 header .home-button-bg {
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: clamp(5.75rem, 7.5vw, 6.5rem);
     block-size: auto;
     max-inline-size: none;
@@ -326,7 +328,7 @@ img {
     text-align: center;
 }
 
-.two-column-layout div {
+.two-column-layout .content-column {
     padding-inline: 0.5rem;
 }
 
@@ -710,6 +712,7 @@ li {
 .homepage .portfolio-navigation .navigation-button .pink-background {
     z-index: 1;
     max-inline-size: none;
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: 133%;
     block-size: auto;
 }
@@ -717,6 +720,7 @@ li {
 .homepage .portfolio-navigation .navigation-button .white-background {
     z-index: 2;
     max-inline-size: none;
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: 100%;
     block-size: auto;
 
@@ -736,12 +740,14 @@ li {
 }
 
 .homepage .portfolio-navigation .navigation-button .coding-cat-thumbnail {
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: 68%;
     block-size: auto;
     transform: translateX(9px);
 }
 
 .homepage .portfolio-navigation .navigation-button .high-dog-thumbnail {
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: 108%;
     block-size: auto;
 }
@@ -794,6 +800,7 @@ li {
 }
 
 .homepage .contact-list .icon-foreground {
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: 4rem;
     block-size: auto;
 
@@ -803,6 +810,7 @@ li {
 }
 
 .homepage .contact-list .icon-background {
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: 9rem;
     block-size: auto;
     max-inline-size: none;
@@ -834,6 +842,7 @@ li {
 
 /* Coding Cat Page */
 .coding-cat .article-hero {
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: clamp(400px, 40vw, 530px);
     block-size: auto;
 
@@ -939,6 +948,7 @@ li {
 .high-dog .article-hero {
     margin-block-start: 3rem;
     margin-block-end: 0.75rem;
+    /* Maintain the aspect ratio of image using block-size auto */
     inline-size: clamp(600px, 55vw, 750px);
     block-size: auto;
     max-inline-size: none;
